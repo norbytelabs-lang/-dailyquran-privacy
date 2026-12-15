@@ -28,11 +28,13 @@
 <div class="wrap">
   <header>
     <h1>Daily Quran (Günlük Kur'an)<br>Gizlilik Politikası / Privacy Policy</h1>
-    <p class="meta">Son güncelleme / Last updated: 08.07.2026 · İletişim / Contact:
+    <p class="meta">Son güncelleme / Last updated: 06.12.2026 · İletişim / Contact:
       <a href="mailto:norbytelabs@gmail.com">norbytelabs@gmail.com</a></p>
     <nav class="lang-nav">
       <a href="#tr">🇹🇷 Türkçe</a>
       <a href="#en">🇬🇧 English</a>
+      <a href="#hesap-silme">Hesap silme</a>
+      <a href="#account-deletion">Account deletion</a>
     </nav>
   </header>
 
@@ -43,7 +45,7 @@
     <h3>Topladığımız veriler</h3>
     <ul>
       <li><strong>Konum (hassas):</strong> Yalnızca <strong>namaz vakitlerini bulunduğun yere göre hesaplamak</strong> için kullanılır. Konum, vakit hesabı yapan servislere (aladhan.com koordinat olarak; Türkiye'de Diyanet kaynağı <em>ezanvakti.emushaf.net</em> şehir/ilçe olarak) iletilir. Arka planda sürekli konum takibi <strong>yapılmaz</strong>; izni reddedebilirsin (bu durumda varsayılan bir şehir gösterilir).</li>
-      <li><strong>Hesap bilgileri:</strong> E-posta adresi, ad, soyad ve hitap (takma ad). Hesap, <strong>Firebase Authentication</strong> ile oluşturulur. <strong>Google ile giriş</strong> seçilirse, Google hesabından e-posta ve adın alınır.</li>
+      <li><strong>Hesap bilgileri (isteğe bağlı):</strong> Uygulamayı <strong>hesap açmadan</strong> kullanabilirsin. Giriş yaparsan e-posta adresin, adın, soyadın ve hitabın <strong>Firebase Authentication</strong> ile işlenir. <strong>Google ile giriş</strong> veya <strong>Apple ile giriş</strong> seçilirse ilgili hesaptan e-posta ve ad alınır (Apple'da e-postanı gizleyebilirsin).</li>
       <li><strong>Kullanıcı içeriği ve tercihler:</strong> Kaydettiğin ayet/hadis/sözler, favoriler, okuma ilerlemen, gün serisi (streak), dil ve şehir tercihin. Bunlar hesabına bağlı olarak <strong>Firebase Firestore</strong>'da saklanır ve cihazların arasında senkronlanır.</li>
       <li><strong>Topluluk içeriği:</strong> Toplulukta paylaştığın <strong>sorular ve cevaplar herkese açıktır</strong>; adın/hitabın diğer kullanıcılara görünür.</li>
       <li><strong>Bildirimler:</strong> Namaz vakti hatırlatmaları <strong>cihazında yerel olarak</strong> oluşturulur; bildirim için kişisel veri toplanmaz veya bir sunucuya gönderilmez.</li>
@@ -57,13 +59,21 @@
     <ul>
       <li><strong>Firebase (Google LLC):</strong> Kimlik doğrulama (Authentication), veri tabanı (Firestore) ve depolama (Storage).</li>
       <li><strong>Firebase Firestore analytics:</strong> Anonim/toplu ekran kullanım sayaçları için kullanılır.</li>
-      <li><strong>Google ile Giriş (Google LLC).</strong></li>
+      <li><strong>Google ile Giriş (Google LLC)</strong> ve <strong>Apple ile Giriş (Apple Inc.)</strong>.</li>
       <li><strong>Namaz vakti servisleri:</strong> aladhan.com ve ezanvakti.emushaf.net (Diyanet) — yalnızca konum/şehir bilgisi.</li>
       <li><strong>İçerik servisleri:</strong> alquran.cloud (Kur'an), fawazahmed0/hadith-api – jsDelivr CDN (hadis), Unsplash (görseller).</li>
     </ul>
 
-    <h3>Verilerin saklanması ve silinmesi</h3>
-    <p>Hesap verilerin, hesabın aktif olduğu sürece saklanır. <strong>Hesabından çıkış</strong> yapabilir veya verilerinin tamamen silinmesini talep edebilirsin — yukarıdaki iletişim adresinden bize ulaş; talebini makul bir sürede yerine getiririz.</p>
+    <h3 id="hesap-silme">Hesap ve veri silme</h3>
+    <p>Hesap verilerin, hesabın aktif olduğu sürece saklanır. Hesabını ve verilerini istediğin zaman silebilirsin:</p>
+    <ul>
+      <li><strong>Uygulama içinden:</strong> Profil → sağ üstteki dişli (Ayarlar) → <strong>Hesabımı sil</strong>. Hesabın, profilin, kayıtların, favorilerin, profil fotoğrafın ve topluluktaki soru/cevapların kalıcı olarak silinir.</li>
+      <li><strong>Uygulamaya erişemiyorsan:</strong> Hesabına bağlı e-posta adresinden <a href="mailto:norbytelabs@gmail.com?subject=Daily%20Quran%20hesap%20silme">norbytelabs@gmail.com</a> adresine "Daily Quran hesap silme" konulu bir e-posta gönder. Talebini en geç 30 gün içinde tamamlar, sonucu bildiririz.</li>
+    </ul>
+    <p>Yasal zorunluluk dışında silinen veriler saklanmaz; yedeklerden de olağan döngü içinde kaldırılır.</p>
+
+    <h3 id="kurallar">Topluluk kuralları ve kullanım koşulları</h3>
+    <p>Toplulukta paylaşım yapmadan önce bu kuralları kabul edersin: Hakaret, küfür, nefret söylemi, taciz, cinsel veya şiddet içeren paylaşımlar, spam, reklam ve kişisel bilgi paylaşımı yasaktır. <strong>Uygunsuz içeriğe hiç tolerans gösterilmez:</strong> bildirilen içerikler 24 saat içinde incelenir ve kaldırılır; kuralları çiğneyen hesaplar susturulur veya kalıcı olarak yasaklanır. Her paylaşımı bildirebilir ve kullanıcıları engelleyebilirsin.</p>
 
     <h3>Güvenlik</h3>
     <p>Veriler Firebase güvenlik kuralları ile korunur; kullanıcı verilerine yalnızca ilgili kullanıcı erişebilir.</p>
@@ -85,7 +95,7 @@
     <h3>Data we collect</h3>
     <ul>
       <li><strong>Location (precise):</strong> Used <strong>only to calculate prayer times for your location</strong>. Your location is sent to prayer-time services (aladhan.com as coordinates; in Türkiye the Diyanet source <em>ezanvakti.emushaf.net</em> as city/district). We do <strong>not</strong> track location in the background; you may decline the permission (a default city is shown instead).</li>
-      <li><strong>Account information:</strong> Email address, first/last name and a display nickname, created via <strong>Firebase Authentication</strong>. If you use <strong>Sign in with Google</strong>, your email and name are obtained from your Google account.</li>
+      <li><strong>Account information (optional):</strong> You can use the app <strong>without an account</strong>. If you sign in, your email address, first/last name and display nickname are processed via <strong>Firebase Authentication</strong>. With <strong>Sign in with Google</strong> or <strong>Sign in with Apple</strong>, your email and name come from that account (Apple lets you hide your email).</li>
       <li><strong>User content &amp; preferences:</strong> Your saved verses/hadith/quotes, favorites, reading progress, daily streak, language and city preference. Stored in <strong>Firebase Firestore</strong> linked to your account and synced across devices.</li>
       <li><strong>Community content:</strong> Questions and answers you post in the community are <strong>public</strong>; your name/nickname is visible to others.</li>
       <li><strong>Notifications:</strong> Prayer reminders are generated <strong>locally on your device</strong>; no personal data is collected or sent for notifications.</li>
@@ -99,13 +109,21 @@
     <ul>
       <li><strong>Firebase (Google LLC):</strong> Authentication, Firestore database, Storage.</li>
       <li><strong>Firebase Firestore analytics:</strong> Used for anonymous, aggregated screen usage counters.</li>
-      <li><strong>Sign in with Google (Google LLC).</strong></li>
+      <li><strong>Sign in with Google (Google LLC)</strong> and <strong>Sign in with Apple (Apple Inc.)</strong>.</li>
       <li><strong>Prayer-time services:</strong> aladhan.com and ezanvakti.emushaf.net (Diyanet) — location/city only.</li>
       <li><strong>Content services:</strong> alquran.cloud (Qur'an), fawazahmed0/hadith-api – jsDelivr CDN (hadith), Unsplash (images).</li>
     </ul>
 
-    <h3>Retention &amp; deletion</h3>
-    <p>Account data is retained while your account is active. You can <strong>sign out</strong> or request full deletion of your data by contacting us at the address above; we will act on your request within a reasonable time.</p>
+    <h3 id="account-deletion">Account &amp; data deletion</h3>
+    <p>Account data is retained while your account is active. You can delete your account and data at any time:</p>
+    <ul>
+      <li><strong>In the app:</strong> Profile → gear icon (Settings) → <strong>Delete account</strong>. Your account, profile, saved items, favorites, profile photo and community questions/answers are permanently deleted.</li>
+      <li><strong>If you cannot access the app:</strong> email <a href="mailto:norbytelabs@gmail.com?subject=Daily%20Quran%20account%20deletion">norbytelabs@gmail.com</a> from the address linked to your account with the subject "Daily Quran account deletion". We complete the request within 30 days and confirm by email.</li>
+    </ul>
+    <p>Deleted data is not kept unless required by law, and is removed from backups in the normal backup cycle.</p>
+
+    <h3 id="terms">Community rules &amp; terms of use</h3>
+    <p>Before posting in the community you agree to these rules: insults, profanity, hate speech, harassment, sexual or violent content, spam, advertising and sharing personal information are not allowed. <strong>There is zero tolerance for objectionable content:</strong> reported content is reviewed within 24 hours and removed, and accounts that break the rules are muted or permanently banned. You can report any post and block any user.</p>
 
     <h3>Security</h3>
     <p>Data is protected by Firebase security rules; user data is accessible only to the owning user.</p>
