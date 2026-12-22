@@ -20,7 +20,7 @@
   li { margin-bottom: 6px; }
   .lang-nav { margin: 16px 0; }
   .lang-nav a { display:inline-block; padding:6px 14px; border:1px solid var(--green); border-radius:20px;
-                text-decoration:none; margin-right:8px; font-size:.9rem; }
+                text-decoration:none; margin:0 8px 8px 0; font-size:.9rem; }
   footer { margin-top:48px; padding-top:16px; border-top:1px solid #eee; color:var(--muted); font-size:.85rem; }
 </style>
 </head>
@@ -28,11 +28,13 @@
 <div class="wrap">
   <header>
     <h1>Daily Quran (Günlük Kur'an)<br>Gizlilik Politikası / Privacy Policy</h1>
-    <p class="meta">Son güncelleme / Last updated: 06.12.2026 · İletişim / Contact:
+    <p class="meta">Son güncelleme / Last updated: 22.12.2026 · İletişim / Contact:
       <a href="mailto:norbytelabs@gmail.com">norbytelabs@gmail.com</a></p>
     <nav class="lang-nav">
       <a href="#tr">🇹🇷 Türkçe</a>
       <a href="#en">🇬🇧 English</a>
+      <a href="#reklamlar">Reklamlar</a>
+      <a href="#ads">Ads</a>
       <a href="#hesap-silme">Hesap silme</a>
       <a href="#account-deletion">Account deletion</a>
     </nav>
@@ -44,7 +46,7 @@
 
     <h3>Topladığımız veriler</h3>
     <ul>
-      <li><strong>Konum (hassas):</strong> Yalnızca <strong>namaz vakitlerini bulunduğun yere göre hesaplamak</strong> için kullanılır. Konum, vakit hesabı yapan servislere (aladhan.com koordinat olarak; Türkiye'de Diyanet kaynağı <em>ezanvakti.emushaf.net</em> şehir/ilçe olarak) iletilir. Arka planda sürekli konum takibi <strong>yapılmaz</strong>; izni reddedebilirsin (bu durumda varsayılan bir şehir gösterilir).</li>
+      <li><strong>Konum (hassas):</strong> Uygulama konumunu yalnızca <strong>namaz vakitlerini ve kıble yönünü bulunduğun yere göre hesaplamak</strong> için kullanır. Konum, vakit hesabı yapan servislere (aladhan.com koordinat olarak; Türkiye'de Diyanet kaynağı <em>ezanvakti.emushaf.net</em> şehir/ilçe olarak) iletilir. Arka planda sürekli konum takibi <strong>yapılmaz</strong>; izni reddedebilirsin (bu durumda varsayılan bir şehir gösterilir).</li>
       <li><strong>Hesap bilgileri (isteğe bağlı):</strong> Uygulamayı <strong>hesap açmadan</strong> kullanabilirsin. Giriş yaparsan e-posta adresin, adın, soyadın ve hitabın <strong>Firebase Authentication</strong> ile işlenir. <strong>Google ile giriş</strong> veya <strong>Apple ile giriş</strong> seçilirse ilgili hesaptan e-posta ve ad alınır (Apple'da e-postanı gizleyebilirsin).</li>
       <li><strong>Kullanıcı içeriği ve tercihler:</strong> Kaydettiğin ayet/hadis/sözler, favoriler, okuma ilerlemen, gün serisi (streak), dil ve şehir tercihin. Bunlar hesabına bağlı olarak <strong>Firebase Firestore</strong>'da saklanır ve cihazların arasında senkronlanır.</li>
       <li><strong>Topluluk içeriği:</strong> Toplulukta paylaştığın <strong>sorular ve cevaplar herkese açıktır</strong>; adın/hitabın diğer kullanıcılara görünür.</li>
@@ -52,13 +54,23 @@
       <li><strong>Kullanım analitiği (anonim):</strong> Uygulamayı iyileştirmek için hangi ekranların kaç kez açıldığı, ekranlarda yaklaşık ne kadar süre geçirildiği ve seçili uygulama dili gibi toplu kullanım istatistikleri tutulur. Bu veriler e-posta, ad, reklam kimliği veya kişisel kullanıcı kimliği içermez; Ayarlar'dan kapatılabilir.</li>
     </ul>
 
-    <h3>Toplamadığımız veriler</h3>
-    <p>Reklam göstermiyoruz, üçüncü taraf reklam/analitik izleyici kullanmıyoruz ve kişisel verilerini <strong>satmıyoruz</strong>.</p>
+    <h3 id="reklamlar">Reklamlar (Google AdMob)</h3>
+    <p>Uygulama ücretsizdir ve 1.12.0 sürümünden itibaren <strong>Google AdMob</strong> reklamlarıyla desteklenir; daha eski sürümlerde reklam yoktur. Reklamlar yalnızca ana ekranda, sure listesinde ve günün kartlarının sonunda çıkar; "Reklam" ya da "Sponsorlu" diye işaretlenir. Kur'an okuyucuda, hadis bölümlerinde, kıblede, vakit tablosunda ve bildirimlerde reklam yoktur.</p>
+    <ul>
+      <li><strong>Google'ın işlediği veriler:</strong> Google; reklam göstermek, ölçmek ve sahteciliği önlemek için reklam kimliği ve benzeri cihaz tanımlayıcılarını, IP adresini (buradan yaklaşık konum tahmin edilebilir), uygulama ve reklamlarla etkileşimini, çökme ve performans bilgilerini işler. Ayrıntılar: <a href="https://policies.google.com/technologies/partner-sites?hl=tr">Google, iş ortaklarının site ve uygulamalarından gelen bilgileri nasıl kullanır</a>.</li>
+      <li><strong>Paylaşmadıklarımız:</strong> Adını, e-postanı, kayıtlarını ve okuma ilerlemeni reklam sistemine vermeyiz ve kimseye satmayız. Konumunu da reklam isteklerine eklemeyiz.</li>
+      <li><strong>Türkiye'de:</strong> Uygulama, ilgi alanına göre reklam isteyip istemediğini sorar. "Evet" demedikçe kişiselleştirilmemiş reklam görürsün. Kararını Ayarlar → <strong>İlgi alanına göre reklam</strong> anahtarından değiştirebilirsin.</li>
+      <li><strong>Avrupa Ekonomik Alanı, Birleşik Krallık ve İsviçre'de:</strong> Reklamlardan önce Google'ın onay formu gösterilir. Seçimini Ayarlar → <strong>Reklam gizlilik tercihleri</strong> bölümünden değiştirebilirsin. Bazı ABD eyaletlerinde de verilerinin reklam için paylaşılmasını aynı yerden reddedebilirsin; bu paylaşım oradaki yasalarda "satış" sayılabilir.</li>
+      <li><strong>iPhone'da:</strong> Reklam kimliğin yalnızca Apple'ın izleme sorusuna izin verirsen kullanılır. İznini iPhone Ayarları → Gizlilik ve Güvenlik → İzleme bölümünden değiştirebilirsin.</li>
+      <li><strong>Android'de:</strong> Reklam kimliğini telefonunun Ayarlar → Gizlilik → Reklamlar bölümünden sıfırlayabilir veya silebilirsin.</li>
+    </ul>
+    <p>Kişiselleştirilmemiş reklamlar ilgi alanlarına göre seçilmez; ancak Google yukarıdaki verileri reklamı göstermek, ölçmek ve sahteciliği önlemek için yine işleyebilir.</p>
 
     <h3>Verilerin paylaşıldığı hizmetler</h3>
     <ul>
       <li><strong>Firebase (Google LLC):</strong> Kimlik doğrulama (Authentication), veri tabanı (Firestore) ve depolama (Storage).</li>
       <li><strong>Firebase Firestore analytics:</strong> Anonim/toplu ekran kullanım sayaçları için kullanılır.</li>
+      <li><strong>Google AdMob (Google LLC):</strong> Reklam gösterimi ve reklam onayı (1.12.0 ve sonrası).</li>
       <li><strong>Google ile Giriş (Google LLC)</strong> ve <strong>Apple ile Giriş (Apple Inc.)</strong>.</li>
       <li><strong>Namaz vakti servisleri:</strong> aladhan.com ve ezanvakti.emushaf.net (Diyanet) — yalnızca konum/şehir bilgisi.</li>
       <li><strong>İçerik servisleri:</strong> alquran.cloud (Kur'an), fawazahmed0/hadith-api – jsDelivr CDN (hadis), Unsplash (görseller).</li>
@@ -94,7 +106,7 @@
 
     <h3>Data we collect</h3>
     <ul>
-      <li><strong>Location (precise):</strong> Used <strong>only to calculate prayer times for your location</strong>. Your location is sent to prayer-time services (aladhan.com as coordinates; in Türkiye the Diyanet source <em>ezanvakti.emushaf.net</em> as city/district). We do <strong>not</strong> track location in the background; you may decline the permission (a default city is shown instead).</li>
+      <li><strong>Location (precise):</strong> The app uses your location <strong>only to calculate prayer times and the Qibla direction for where you are</strong>. Your location is sent to prayer-time services (aladhan.com as coordinates; in Türkiye the Diyanet source <em>ezanvakti.emushaf.net</em> as city/district). We do <strong>not</strong> track location in the background; you may decline the permission (a default city is shown instead).</li>
       <li><strong>Account information (optional):</strong> You can use the app <strong>without an account</strong>. If you sign in, your email address, first/last name and display nickname are processed via <strong>Firebase Authentication</strong>. With <strong>Sign in with Google</strong> or <strong>Sign in with Apple</strong>, your email and name come from that account (Apple lets you hide your email).</li>
       <li><strong>User content &amp; preferences:</strong> Your saved verses/hadith/quotes, favorites, reading progress, daily streak, language and city preference. Stored in <strong>Firebase Firestore</strong> linked to your account and synced across devices.</li>
       <li><strong>Community content:</strong> Questions and answers you post in the community are <strong>public</strong>; your name/nickname is visible to others.</li>
@@ -102,13 +114,23 @@
       <li><strong>Usage analytics (anonymous):</strong> To improve the app, we keep aggregated usage statistics such as which screens are opened, approximate time spent on screens, and selected app language. This does not include email, name, advertising ID, or a personal user identifier, and can be turned off in Settings.</li>
     </ul>
 
-    <h3>Data we do not collect</h3>
-    <p>We show no ads, use no third-party advertising/analytics trackers, and do <strong>not</strong> sell your personal data.</p>
+    <h3 id="ads">Ads (Google AdMob)</h3>
+    <p>The app is free and, starting with version 1.12.0, supported by <strong>Google AdMob</strong> ads; earlier versions show no advertising. Ads appear only on the home screen, in the surah list and after the daily cards, and are labelled "Ad" or "Sponsored". There are no ads in the Quran reader, the hadith sections, the Qibla screen, the prayer timetable or notifications.</p>
+    <ul>
+      <li><strong>Data processed by Google:</strong> To show and measure ads and to prevent fraud, Google processes the advertising ID and similar device identifiers, your IP address (from which an approximate location can be estimated), your interactions with the app and its ads, and crash and performance information. Details: <a href="https://policies.google.com/technologies/partner-sites?hl=en">How Google uses information from sites or apps that use its services</a>.</li>
+      <li><strong>What we do not share:</strong> We do not pass your name, email, saved items or reading progress to the ad system, and we do not sell them to anyone. We do not add your location to ad requests either.</li>
+      <li><strong>In Türkiye:</strong> The app asks whether you want interest-based ads. Unless you say "Yes", you see non-personalized ads. You can change this with the switch in Settings → <strong>Interest-based ads</strong>.</li>
+      <li><strong>In the European Economic Area, the United Kingdom and Switzerland:</strong> Google's consent form is shown before any ads. You can change your choice in Settings → <strong>Ad privacy preferences</strong>. In some US states you can also opt out there of sharing your data for advertising; the laws of those states may call this sharing a "sale".</li>
+      <li><strong>On iPhone:</strong> Your advertising ID is used only if you allow it when Apple's tracking question appears. You can change this in iPhone Settings → Privacy &amp; Security → Tracking.</li>
+      <li><strong>On Android:</strong> You can reset or delete your advertising ID in your phone's Settings → Privacy → Ads.</li>
+    </ul>
+    <p>Non-personalized ads are not chosen based on your interests, but Google may still process the data above to show and measure ads and to prevent fraud.</p>
 
     <h3>Third-party services</h3>
     <ul>
       <li><strong>Firebase (Google LLC):</strong> Authentication, Firestore database, Storage.</li>
       <li><strong>Firebase Firestore analytics:</strong> Used for anonymous, aggregated screen usage counters.</li>
+      <li><strong>Google AdMob (Google LLC):</strong> Showing ads and managing ad consent (1.12.0 and later).</li>
       <li><strong>Sign in with Google (Google LLC)</strong> and <strong>Sign in with Apple (Apple Inc.)</strong>.</li>
       <li><strong>Prayer-time services:</strong> aladhan.com and ezanvakti.emushaf.net (Diyanet) — location/city only.</li>
       <li><strong>Content services:</strong> alquran.cloud (Qur'an), fawazahmed0/hadith-api – jsDelivr CDN (hadith), Unsplash (images).</li>
